@@ -10,7 +10,7 @@ let list=[]
 mainCont.addEventListener('submit',(e)=>{
     e.preventDefault();
     const task=taskInput.value.trim();
-    console.log(task)
+    // console.log(task)
 
     if(task=="") return;
 
